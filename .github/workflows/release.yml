@@ -43,7 +43,7 @@ jobs:
     needs: validate-branch
     permissions:
       contents: write
-    uses: rysk-tanaka/workflows/.github/workflows/release-on-version-change.yml@42f2bfb789fd35accc06f60bf631100503a39d09 # main
+    uses: rysk-tanaka/workflows/.github/workflows/release-on-version-change.yml@5a29a5d0d96077f35a2a2a876edbfdbaa045f502 # main
     with:
       version_source: pyproject
       tag_prefix: v

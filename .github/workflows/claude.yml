@@ -23,6 +23,6 @@ jobs:
       issues: write
       actions: read
       id-token: write
-    uses: rysk-tanaka/workflows/.github/workflows/claude.yml@42f2bfb789fd35accc06f60bf631100503a39d09 # main
+    uses: rysk-tanaka/workflows/.github/workflows/claude.yml@5a29a5d0d96077f35a2a2a876edbfdbaa045f502 # main
     secrets:
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
